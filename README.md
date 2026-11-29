@@ -1,111 +1,166 @@
-<h1 align="center">Hi 👋, I'm Vighnesh Gaikwad</h1>
-<h3 align="center">Bioinformatics MSc Student | Pivoting into Data Science & Healthcare Analytics</h3>
+# Hi 👋, I'm Vighnesh Gaikwad
+
+### 🎓 MSc Bioinformatics Student | Aspiring Data Analyst | Healthcare & Genomics Analytics
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=MSc+Bioinformatics+Student;Python+%7C+Pandas+%7C+scikit-learn+%7C+SQL;Healthcare+%26+Genomics+Data+Analysis;Building+one+model+at+a+time+%F0%9F%A7%AC" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=MSc+Bioinformatics+Student;Python+%7C+Pandas+%7C+NumPy+%7C+SQL;Machine+Learning+%26+Data+Analysis;Bioinformatics+%26+Computer+Vision;Building+Projects+One+Step+at+a+Time+%F0%9F%A7%AC" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vighneshgaikwad59-web&color=2E9EF7&style=flat" alt="Profile views" />
-</p>
-
----
-
-### 🔬 About Me
-
-- 🎓 Currently pursuing **MSc Bioinformatics** (Mumbai), after a **BSc in Biotechnology**
-- 🧪 Certified in **Oracle AI/ML**
-- 🐍 Udemy Certified — Complete Python Bootcamp (Jose Portilla)
-- 🩺 Targeting entry-level roles / internships in **healthcare & clinical data analysis**
-- 🧬 Interested in the intersection of **biology + data**: genomics, sequence analysis, and health informatics
-- 🤖 Actively building a **scikit-learn** project portfolio — regression, classification, and clustering
-- 🌱 Currently sharpening skills in **SQL**, and exploring **FastAPI** next
----
-
-### 🛠️ Tech Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://komarev.com/ghpvc/?username=vighneshgaikwad59-web&color=2E9EF7&style=flat" alt="Profile Views" />
 </p>
 
 ---
 
-### 🤖 Machine Learning Projects (scikit-learn)
+## 🔬 About Me
 
-| Project | Description |
-|---|---|
-| 🩺 **[Diabetes Prediction](#)** | Logistic Regression on Pima Indians Diabetes Dataset — confusion matrix, ROC curve, feature importance |
-| 🍎 **[KNN Apple vs Mango Classifier](#)** | KNeighborsClassifier on weight/size features with decision boundary plot |
-| 🍊 **[Decision Tree Orange vs Apple Classifier](#)** | DecisionTreeClassifier on fruit features |
-| 🌳 **[Decision Tree vs Random Forest Fruit Classifier](#)** | Side-by-side accuracy comparison of two models |
-| 📈 **[Student Marks Predictor](#)** | Multi-feature Linear Regression (hours, attendance, previous score, sleep) with full EDA + scaling pipeline |
-| 💰 **[Salary Predictor](#)** | Linear Regression on years of experience vs salary |
-| ⏱️ **[Max Hours Pass Predictor](#)** | Logistic Regression predicting pass/fail from hours studied |
-| 📊 **[Regression Metrics Evaluator](#)** | MAE / MSE / RMSE comparison on real vs predicted scores |
-| 🎯 **[K-Means Customer Clustering](#)** | Unsupervised clustering (Age vs Spending) into 3 customer segments |
-| 🔤 **[Categorical Encoding Demo](#)** | Label Encoding vs One-Hot Encoding comparison |
+- 🎓 Currently pursuing **MSc Bioinformatics** after completing a **BSc Biotechnology**.
+- 🧪 Certified in **Oracle AI/ML**.
+- 🐍 Udemy Certified – Complete Python Bootcamp by Jose Portilla.
+- 📊 Interested in **Data Analytics, Machine Learning, and Healthcare Analytics**.
+- 🧬 Interested in genomics, biological data analysis, and sequence analysis.
+- 🤖 Building practical projects using Python and Scikit-learn.
+- 👁️ Exploring Computer Vision using OpenCV.
+- 🌱 Currently improving my skills in SQL, Machine Learning, and FastAPI.
+- 🎯 Career Goal: To work as a Data Analyst in healthcare, biotechnology, or related industries.
 
 ---
 
-### 🧬 Bioinformatics Projects
+## 🛠️ Tech Stack
 
-| Project | Description |
-|---|---|
-| 🧬 **[DNA Toolkit](#)** | CLI tool for DNA transcription & reverse complement |
-| 🧫 **[FASTA Sequence Stats Analyzer](#)** | Pure Python CLI for GC content & base composition |
-| 🩸 **[DNA Nucleotide Counter](#)** | Counts nucleotide frequencies from sequence input |
-| 🧪 **[Gene Expression Analysis (Control vs Cancer)](#)** | Fold-change calculation + visualization with pandas/matplotlib |
-| 🩹 **[Glucose Levels Distribution Analyzer](#)** | Frequency distribution plot of clinical glucose data |
+### Programming Languages & Database
 
----
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
 
-### 📊 Data & Visualization Projects
+### Data Science & Machine Learning
 
-| Project | Description |
-|---|---|
-| 📦 **[CSV Data Analyzer](#)** | Analyzes and summarizes CSV datasets |
-| 🎓 **[Student Grade Analyzer](#)** | NumPy-based CLI for class marks statistics |
-| 📉 **[Matplotlib Subplot Visualizer](#)** | 2x2 subplot demo — bar/line/horizontal bar charts |
-| 🌊 **[Wave Plot Visualizer](#)** | Sine/cosine wave plotting |
-| 📈 **[Population Growth Simulator](#)** | Exponential vs logistic growth models |
-| 🗃️ **[SQL Practice Projects](#)** | Student Database & Mini Library Database (CRUD, aggregates) |
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
+</p>
 
----
+### Computer Vision & Development Tools
 
-### 🧰 Utility & Misc Projects
-
-| Project | Description |
-|---|---|
-| ♠️ **[Blackjack Hand Value Calculator](#)** | Calculates optimal Blackjack hand values |
-| 🔐 **[Password Generator](#)** | Customizable-length CLI password generator |
-| 🔎 **[Web Scraper (books.toscrape.com)](#)** | Scrapes and structures book data |
-| 📦 **[ZipCraft](#)** | File compression/archiving utility |
-| ⏰ **[Max-Hours-Finder](#)** | Finds maximum working hours from schedule data |
-| 🔁 **[Palindrome Checker](#)** | 13-line CLI script |
+<p>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+</p>
 
 ---
 
-### 📈 GitHub Stats
+## 🤖 Machine Learning Projects
+
+| Project | Description |
+|---|---|
+| 🩺 **Diabetes Prediction** | Logistic Regression using the Pima Indians Diabetes Dataset with model evaluation and confusion matrix. |
+| 🍎 **KNN Apple vs Mango Classifier** | Classifies apples and mangoes using weight and size features with KNN. |
+| 🍊 **Decision Tree Fruit Classifier** | Uses Decision Tree Classification to distinguish between fruits. |
+| 🌳 **Decision Tree vs Random Forest** | Compares the performance and accuracy of two classification algorithms. |
+| 📈 **Student Marks Predictor** | Multi-feature Linear Regression using study hours, attendance, previous scores, and sleep. |
+| 💰 **Salary Predictor** | Predicts salary based on years of work experience using Linear Regression. |
+| ⏱️ **Pass/Fail Predictor** | Logistic Regression model predicting student pass/fail results based on study hours. |
+| 📊 **Regression Metrics Evaluator** | Evaluates prediction performance using MAE, MSE, and RMSE. |
+| 🎯 **K-Means Customer Clustering** | Groups customers into three segments based on age and spending score. |
+| 🔤 **Categorical Encoding Demo** | Demonstrates Label Encoding and One-Hot Encoding techniques. |
+
+---
+
+## 🧬 Bioinformatics Projects
+
+| Project | Description |
+|---|---|
+| 🧬 **DNA Toolkit** | Python CLI tool for DNA transcription and reverse complement generation. |
+| 🧫 **FASTA Sequence Stats Analyzer** | Calculates GC content and nucleotide composition from FASTA sequences. |
+| 🩸 **DNA Nucleotide Counter** | Counts and analyzes nucleotide frequencies in DNA sequences. |
+| 🧪 **Gene Expression Analysis** | Analyzes Control vs Cancer gene expression data using fold-change calculations and visualization. |
+| 🩹 **Glucose Levels Distribution Analyzer** | Analyzes clinical glucose data using frequency distributions and plots. |
+
+---
+
+## 👁️ Computer Vision Projects
+
+| Project | Description |
+|---|---|
+| 📸 **Face Detection using OpenCV** | Python-based face detection using OpenCV and Haar Cascade Classifier. Detects human faces from images and camera input. |
+
+**Technologies:** Python, OpenCV (`cv2`), Haar Cascade Classifier, XML.
+
+---
+
+## 📊 Data Analysis & Visualization Projects
+
+| Project | Description |
+|---|---|
+| 📦 **CSV Data Analyzer** | Reads, analyzes, and summarizes structured CSV datasets. |
+| 🎓 **Student Grade Analyzer** | NumPy-based CLI application for calculating class marks statistics. |
+| 📉 **Matplotlib Subplot Visualizer** | Demonstrates bar, line, and horizontal bar charts using 2×2 subplots. |
+| 🌊 **Wave Plot Visualizer** | Visualizes sine and cosine waves using Matplotlib. |
+| 📈 **Population Growth Simulator** | Simulates and compares exponential and logistic population growth. |
+| 🗃️ **SQL Practice Projects** | Student Database and Mini Library Database with CRUD operations and aggregate queries. |
+
+---
+
+## 🧰 Python Utility & Miscellaneous Projects
+
+| Project | Description |
+|---|---|
+| ♠️ **Blackjack Hand Value Calculator** | Calculates the optimal value of a Blackjack hand. |
+| 🔐 **Password Generator** | Generates customizable passwords using Python. |
+| 🔎 **Web Scraper** | Extracts and structures book information from books.toscrape.com. |
+| 📦 **ZipCraft** | Python utility for file compression and archiving. |
+| ⏰ **Max-Hours-Finder** | Finds maximum working hours from schedule data. |
+| 🔁 **Palindrome Checker** | Simple Python CLI application to check palindrome strings. |
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Python Programming
+- SQL and Database Management
+- Machine Learning with Scikit-learn
+- FastAPI and REST API Development
+- PyTorch and Deep Learning
+- Bioinformatics Data Analysis
+- Computer Vision with OpenCV
+
+---
+
+## 📈 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vighneshgaikwad59-web&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vighneshgaikwad59-web&layout=compact&theme=tokyonight" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vighneshgaikwad59-web&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vighneshgaikwad59-web&layout=compact&theme=tokyonight" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vighneshgaikwad59-web&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vighneshgaikwad59-web&theme=tokyonight" alt="GitHub Streak"/>
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p>
+  <a href="https://github.com/vighneshgaikwad59-web">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
 <p align="center">
   <i>🧪 "Every dataset is a sequence waiting to be aligned." 🧬</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! Let's learn, build, and grow together.
 </p>
