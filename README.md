@@ -161,6 +161,4 @@
   <i>🧪 "Every dataset is a sequence waiting to be aligned." 🧬</i>
 </p>
 
-<p align="center">
-  ⭐ Thanks for visiting my profile! Let's learn, build, and grow together.
-</p>
+
